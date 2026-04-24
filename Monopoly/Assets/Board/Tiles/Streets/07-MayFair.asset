@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 755b3a49ecfd2314e993b4c7a264518e, type: 3}
+  m_Name: 07-MayFair
+  m_EditorClassIdentifier: 
+  cost: 400
+  mortgage: 200
+  color: {r: 0, g: 0.036904335, b: 1, a: 1}
+  name: May Fair
+  baseRent: 50
+  houseRent: c80000005802000078050000a4060000
+  hotelRent: 2000
+  houseCost: 200
+  hotelCost: 200
